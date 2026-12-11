@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/sunishka2107-blip/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0554-brick-wall](https://github.com/sunishka2107-blip/Leetcode/tree/master/0554-brick-wall) |
 | [0729-my-calendar-i](https://github.com/sunishka2107-blip/Leetcode/tree/master/0729-my-calendar-i) |
 | [0867-transpose-matrix](https://github.com/sunishka2107-blip/Leetcode/tree/master/0867-transpose-matrix) |
 | [0881-boats-to-save-people](https://github.com/sunishka2107-blip/Leetcode/tree/master/0881-boats-to-save-people) |
@@ -491,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunishka2107-blip/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0554-brick-wall](https://github.com/sunishka2107-blip/Leetcode/tree/master/0554-brick-wall) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sunishka2107-blip/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/sunishka2107-blip/Leetcode/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1357-apply-discount-every-n-orders](https://github.com/sunishka2107-blip/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
