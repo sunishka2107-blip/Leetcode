@@ -155,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/sunishka2107-blip/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/sunishka2107-blip/Leetcode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0881-boats-to-save-people](https://github.com/sunishka2107-blip/Leetcode/tree/master/0881-boats-to-save-people) |
+| [0925-long-pressed-name](https://github.com/sunishka2107-blip/Leetcode/tree/master/0925-long-pressed-name) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sunishka2107-blip/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers](https://github.com/sunishka2107-blip/Leetcode/tree/master/1577-number-of-ways-where-square-of-number-is-equal-to-product-of-two-numbers) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sunishka2107-blip/Leetcode/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -593,6 +594,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/sunishka2107-blip/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0344-reverse-string](https://github.com/sunishka2107-blip/Leetcode/tree/master/0344-reverse-string) |
 | [0848-shifting-letters](https://github.com/sunishka2107-blip/Leetcode/tree/master/0848-shifting-letters) |
+| [0925-long-pressed-name](https://github.com/sunishka2107-blip/Leetcode/tree/master/0925-long-pressed-name) |
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/sunishka2107-blip/Leetcode/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/sunishka2107-blip/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
