@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2352-equal-row-and-column-pairs](https://github.com/sunishka2107-blip/Leetcode/tree/master/2352-equal-row-and-column-pairs) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/sunishka2107-blip/Leetcode/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/sunishka2107-blip/Leetcode/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
+| [2527-find-xor-beauty-of-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/2527-find-xor-beauty-of-array) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/sunishka2107-blip/Leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2660-determine-the-winner-of-a-bowling-game](https://github.com/sunishka2107-blip/Leetcode/tree/master/2660-determine-the-winner-of-a-bowling-game) |
 | [2740-find-the-value-of-the-partition](https://github.com/sunishka2107-blip/Leetcode/tree/master/2740-find-the-value-of-the-partition) |
@@ -199,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/sunishka2107-blip/Leetcode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/sunishka2107-blip/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/sunishka2107-blip/Leetcode/tree/master/0287-find-the-duplicate-number) |
+| [2527-find-xor-beauty-of-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/2527-find-xor-beauty-of-array) |
 | [3309-maximum-possible-number-by-binary-concatenation](https://github.com/sunishka2107-blip/Leetcode/tree/master/3309-maximum-possible-number-by-binary-concatenation) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/sunishka2107-blip/Leetcode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Matrix
@@ -276,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2413-smallest-even-multiple](https://github.com/sunishka2107-blip/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/sunishka2107-blip/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2470-number-of-subarrays-with-lcm-equal-to-k](https://github.com/sunishka2107-blip/Leetcode/tree/master/2470-number-of-subarrays-with-lcm-equal-to-k) |
+| [2527-find-xor-beauty-of-array](https://github.com/sunishka2107-blip/Leetcode/tree/master/2527-find-xor-beauty-of-array) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/sunishka2107-blip/Leetcode/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/sunishka2107-blip/Leetcode/tree/master/2816-double-a-number-represented-as-a-linked-list) |
 | [2961-double-modular-exponentiation](https://github.com/sunishka2107-blip/Leetcode/tree/master/2961-double-modular-exponentiation) |
