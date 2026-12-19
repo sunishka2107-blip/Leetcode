@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3759-count-elements-with-at-least-k-greater-values](https://github.com/sunishka2107-blip/Leetcode/tree/master/3759-count-elements-with-at-least-k-greater-values) |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/sunishka2107-blip/Leetcode/tree/master/3774-absolute-difference-between-maximum-and-minimum-k-elements) |
 | [3804-number-of-centered-subarrays](https://github.com/sunishka2107-blip/Leetcode/tree/master/3804-number-of-centered-subarrays) |
+| [3819-rotate-non-negative-elements](https://github.com/sunishka2107-blip/Leetcode/tree/master/3819-rotate-non-negative-elements) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/sunishka2107-blip/Leetcode/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3903-smallest-stable-index-i](https://github.com/sunishka2107-blip/Leetcode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/sunishka2107-blip/Leetcode/tree/master/3904-smallest-stable-index-ii) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/sunishka2107-blip/Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/sunishka2107-blip/Leetcode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/sunishka2107-blip/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3819-rotate-non-negative-elements](https://github.com/sunishka2107-blip/Leetcode/tree/master/3819-rotate-non-negative-elements) |
 | [3894-traffic-signal-color](https://github.com/sunishka2107-blip/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
